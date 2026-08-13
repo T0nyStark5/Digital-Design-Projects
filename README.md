@@ -119,7 +119,10 @@ This repository is maintained to:
 
 # Author
 
-## Shudharshan A.
+## Shudharshan A
+## Pravin Kumar V
+## Vinay P Ramesh
+## Santhosh Kiran 
 
 Electronics and Communication Engineering (ECE)
 
